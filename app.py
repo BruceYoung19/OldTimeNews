@@ -54,7 +54,7 @@ def test_data():
     news_posts = response.json()    
     articles = news_posts.get('articles',[])
     
-    return render_template('test.html',posts=articles)
+    return render_template('test.html',posts=articles,subject=subject)
 
 if __name__ == '__main__':
     app.run(debug=True)

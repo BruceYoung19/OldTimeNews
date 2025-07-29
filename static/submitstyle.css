@@ -1,3 +1,7 @@
+*{
+  font-family: Arial;
+}
+
 .bar {
   Background-color: black;
   Height:10px ;
@@ -9,6 +13,9 @@ h1 {
   margin-bottom-padding: 1px;
   margin: 0.6px;
 }
+.nav-bar{
+  text-align:center;
+}
 
 .news-box{
   text-align: center;
@@ -19,6 +26,8 @@ h1 {
 }
 
 .tab-bar{
+  margin:0 auto;
+  width:fit-content;
   text-align: center;
 }
 

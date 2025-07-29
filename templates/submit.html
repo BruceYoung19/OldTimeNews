@@ -6,17 +6,16 @@
     <p2> NUMBER OF RESULTS: {{num}} | DATE : {{date}}  </p2>
   </div>
   
-  <div class= "bar" >
-    <p></p></div>
-  
-  <a href= {{ url_for('home') }} class= 'tab-bar' >home</a>
-
-  <div class= "bar" >
-    <p></p></div> 
+  <div class="nav-bar">
+  <div class= "bar" ><p></p></div>
+  <a href= {{ url_for('home') }} class= 'tab-bar' >Home</a>
+  <div class= "bar" ><p></p></div>
+  </div>
  
   {% for post in news %}
   <div class ="news-box ">
-    <h2 class="intersect-text"> {{ post.title }}  </h2>
+    <img src= {{post.urlToImage}} width="200" height="200"></img>
+    <h2> {{ post.title }}  </h2>
     <p> {{ post.description }} </p>
     <img src= {{post.urlToImage}} width="200" height="200"></img>
     <a href= {{post.url}} class = "intersect-text"> Full article</a>
