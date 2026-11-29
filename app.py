@@ -4,9 +4,9 @@ from datetime import date
 import json
 
 # For secrets
-import configparser
-import httpx
-import requests
+#import configparser
+#import httpx
+#import requests
 
 def getapikey():
     config = configparser.ConfigParser()
@@ -56,5 +56,10 @@ def test_data():
     
     return render_template('test.html',posts=articles,subject=subject)
 
+@app.route('/cs')
+def chinese_style():
+    today = date.today()
+    return render_template('chinese-style.html',today_date=today)
+
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=True,host="0.0.0.0",port="5000")
