@@ -1,0 +1,425 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//New Zealand Working Day Calculator//workingdaycalculator.nz//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:NZ Public Holidays & School Terms 2026
+X-WR-TIMEZONE:Pacific/Auckland
+BEGIN:VEVENT
+SUMMARY:New Year's Day
+DTSTART:20260101
+DTSTAMP:20261202T074933Z
+UID:nz_new_years_day-2026-01-01@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Day after New Year's Day
+DTSTART:20260102
+DTSTAMP:20261202T074933Z
+UID:nz_day_after_new_years_day-2026-01-02@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wellington Anniversary
+DTSTART:20260119
+DTSTAMP:20261202T074933Z
+UID:nz_wgn_anniversary-2026-01-19@api.workingdaycalculator.com
+LOCATION:Wellington
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Auckland Anniversary
+DTSTART:20260126
+DTSTAMP:20261202T074933Z
+UID:nz_auk_anniversary-2026-01-26@api.workingdaycalculator.com
+LOCATION:Auckland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nelson Anniversary
+DTSTART:20260202
+DTSTAMP:20261202T074933Z
+UID:nz_nsn_anniversary-2026-02-02@api.workingdaycalculator.com
+LOCATION:Nelson
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Waitangi Day
+DTSTART:20260206
+DTSTAMP:20261202T074933Z
+UID:nz_waitangi_day-2026-02-06@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chinese New Year
+DTSTART:20260217
+DTSTAMP:20261202T074933Z
+UID:nz_sig_chinese_new_year-2026-02-17@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Children's Day
+DTSTART:20260301
+DTSTAMP:20261202T074933Z
+UID:nz_sig_childrens_day-2026-03-01@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:International Women's Day
+DTSTART:20260308
+DTSTAMP:20261202T074933Z
+UID:nz_sig_international_womens_day-2026-03-08@api.workingdaycalculator.co
+ m
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Taranaki Anniversary
+DTSTART:20260309
+DTSTAMP:20261202T074933Z
+UID:nz_tki_anniversary-2026-03-09@api.workingdaycalculator.com
+LOCATION:Taranaki
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Walk to Work Day
+DTSTART:20260311
+DTSTAMP:20261202T074933Z
+UID:nz_sig_walk_to_work_day-2026-03-11@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:St Patrick's Day
+DTSTART:20260317
+DTSTAMP:20261202T074933Z
+UID:nz_sig_st_patricks_day-2026-03-17@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Race Relations Day
+DTSTART:20260321
+DTSTAMP:20261202T074933Z
+UID:nz_sig_race_relations_day-2026-03-21@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Otago Anniversary
+DTSTART:20260323
+DTSTAMP:20261202T074933Z
+UID:nz_ota_anniversary-2026-03-23@api.workingdaycalculator.com
+LOCATION:Otago
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:April Fools' Day
+DTSTART:20260401
+DTSTAMP:20261202T074933Z
+UID:nz_sig_april_fools_day-2026-04-01@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Good Friday
+DTSTART:20260403
+DTSTAMP:20261202T074933Z
+UID:nz_good_friday-2026-04-03@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daylight Savings Ends
+DTSTART:20260405
+DTSTAMP:20261202T074933Z
+UID:nz_sig_daylight_savings_ends-2026-04-05@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Easter Monday
+DTSTART:20260406
+DTSTAMP:20261202T074933Z
+UID:nz_easter_monday-2026-04-06@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Southland Anniversary
+DTSTART:20260407
+DTSTAMP:20261202T074933Z
+UID:nz_stl_anniversary-2026-04-07@api.workingdaycalculator.com
+LOCATION:Southland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Earth Day
+DTSTART:20260422
+DTSTAMP:20261202T074933Z
+UID:nz_sig_earth_day-2026-04-22@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Poppy Day
+DTSTART:20260424
+DTSTAMP:20261202T074933Z
+UID:nz_sig_poppy_day-2026-04-24@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anzac Day
+DTSTART:20260425
+DTSTAMP:20261202T074933Z
+UID:nz_anzac_day-2026-04-25@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Anzac Day (observed)
+DTSTART:20260427
+DTSTAMP:20261202T074933Z
+UID:nz_anzac_day_observed-2026-04-27@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Star Wars Day
+DTSTART:20260504
+DTSTAMP:20261202T074933Z
+UID:nz_sig_star_wars_day-2026-05-04@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mother's Day
+DTSTART:20260510
+DTSTAMP:20261202T074933Z
+UID:nz_sig_mothers_day-2026-05-10@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pink Shirt Day
+DTSTART:20260515
+DTSTAMP:20261202T074933Z
+UID:nz_sig_pink_shirt_day-2026-05-15@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pink Ribbon Street Appeal
+DTSTART:20260531
+DTSTAMP:20261202T074933Z
+UID:nz_sig_pink_ribbon_street_appeal-2026-05-31@api.workingdaycalculator.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:King's Birthday
+DTSTART:20260601
+DTSTAMP:20261202T074933Z
+UID:nz_kings_birthday-2026-06-01@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Refugee Day
+DTSTART:20260620
+DTSTAMP:20261202T074933Z
+UID:nz_sig_world_refugee_day-2026-06-20@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:National Disco Day
+DTSTART:20260702
+DTSTAMP:20261202T074933Z
+UID:nz_sig_national_disco_day-2026-07-02@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Matariki
+DTSTART:20260710
+DTSTAMP:20261202T074933Z
+UID:nz_matariki-2026-07-10@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:International Day of Indigenous People
+DTSTART:20260809
+DTSTAMP:20261202T074933Z
+UID:nz_sig_international_day_of_indigenous_people-2026-08-09@api.workingda
+ ycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daffodil Day
+DTSTART:20260828
+DTSTAMP:20261202T074933Z
+UID:nz_sig_daffodil_day-2026-08-28@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Random Acts of Kindness Day
+DTSTART:20260901
+DTSTAMP:20261202T074933Z
+UID:nz_sig_random_acts_of_kindness_day-2026-09-01@api.workingdaycalculator
+ .com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Father's Day
+DTSTART:20260906
+DTSTAMP:20261202T074933Z
+UID:nz_sig_fathers_day-2026-09-06@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:International Talk Like a Pirate Day
+DTSTART:20260919
+DTSTAMP:20261202T074933Z
+UID:nz_sig_international_talk_like_a_pirate_day-2026-09-19@api.workingdayc
+ alculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:International Hobbit Day
+DTSTART:20260922
+DTSTAMP:20261202T074933Z
+UID:nz_sig_international_hobbit_day-2026-09-22@api.workingdaycalculator.co
+ m
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daylight Savings Starts
+DTSTART:20260927
+DTSTAMP:20261202T074933Z
+UID:nz_sig_daylight_savings_starts-2026-09-27@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:South Canterbury Anniversary
+DTSTART:20260928
+DTSTAMP:20261202T074933Z
+UID:nz_stc_anniversary-2026-09-28@api.workingdaycalculator.com
+LOCATION:South Canterbury
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pink Ribbon Day
+DTSTART:20261008
+DTSTAMP:20261202T074933Z
+UID:nz_sig_pink_ribbon_day-2026-10-08@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:World Mental Health Day
+DTSTART:20261010
+DTSTAMP:20261202T074933Z
+UID:nz_sig_world_mental_health_day-2026-10-10@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hawke's Bay Anniversary
+DTSTART:20261023
+DTSTAMP:20261202T074933Z
+UID:nz_hkb_anniversary-2026-10-23@api.workingdaycalculator.com
+LOCATION:Hawke's Bay
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Labour Day
+DTSTART:20261026
+DTSTAMP:20261202T074933Z
+UID:nz_labour_day-2026-10-26@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Halloween
+DTSTART:20261031
+DTSTAMP:20261202T074933Z
+UID:nz_sig_halloween-2026-10-31@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marlborough Anniversary
+DTSTART:20261102
+DTSTAMP:20261202T074933Z
+UID:nz_mbh_anniversary-2026-11-02@api.workingdaycalculator.com
+LOCATION:Marlborough
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Guy Fawkes Night
+DTSTART:20261105
+DTSTAMP:20261202T074933Z
+UID:nz_sig_guy_fawkes_night-2026-11-05@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gumboot Friday
+DTSTART:20261106
+DTSTAMP:20261202T074933Z
+UID:nz_sig_gumboot_friday-2026-11-06@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Diwali
+DTSTART:20261108
+DTSTAMP:20261202T074933Z
+UID:nz_sig_diwali-2026-11-08@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Canterbury Anniversary
+DTSTART:20261113
+DTSTAMP:20261202T074933Z
+UID:nz_can_anniversary-2026-11-13@api.workingdaycalculator.com
+LOCATION:Canterbury
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:International Men's Day
+DTSTART:20261119
+DTSTAMP:20261202T074933Z
+UID:nz_sig_international_mens_day-2026-11-19@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:White Ribbon Day
+DTSTART:20261125
+DTSTAMP:20261202T074933Z
+UID:nz_sig_white_ribbon_day-2026-11-25@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Black Friday
+DTSTART:20261127
+DTSTAMP:20261202T074933Z
+UID:nz_sig_black_friday-2026-11-27@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chatham Islands Anniversary
+DTSTART:20261130
+DTSTAMP:20261202T074933Z
+UID:nz_cit_anniversary-2026-11-30@api.workingdaycalculator.com
+LOCATION:Chatham Islands
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Westland Anniversary
+DTSTART:20261130
+DTSTAMP:20261202T074933Z
+UID:nz_wtc_anniversary-2026-11-30@api.workingdaycalculator.com
+LOCATION:Westland
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cyber Monday
+DTSTART:20261130
+DTSTAMP:20261202T074933Z
+UID:nz_sig_cyber_monday-2026-11-30@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Red Ribbon Day
+DTSTART:20261201
+DTSTAMP:20261202T074933Z
+UID:nz_sig_red_ribbon_day-2026-12-01@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Crate Day
+DTSTART:20261205
+DTSTAMP:20261202T074933Z
+UID:nz_sig_crate_day-2026-12-05@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas Day
+DTSTART:20261225
+DTSTAMP:20261202T074933Z
+UID:nz_christmas_day-2026-12-25@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boxing Day
+DTSTART:20261226
+DTSTAMP:20261202T074933Z
+UID:nz_boxing_day-2026-12-26@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boxing Day (observed)
+DTSTART:20261228
+DTSTAMP:20261202T074933Z
+UID:nz_boxing_day_observed-2026-12-28@api.workingdaycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Summer Holidays (Start of Year)
+DTSTART:20260101
+DTEND:20260126
+DTSTAMP:20261202T074933Z
+UID:school-2026-01-01-2026-01-26-summer-holidays-start-of-year@api.working
+ daycalculator.com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 1 Holidays
+DTSTART:20260403
+DTEND:20260420
+DTSTAMP:20261202T074933Z
+UID:school-2026-04-03-2026-04-20-term-1-holidays@api.workingdaycalculator.
+ com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 2 Holidays
+DTSTART:20260704
+DTEND:20260720
+DTSTAMP:20261202T074933Z
+UID:school-2026-07-04-2026-07-20-term-2-holidays@api.workingdaycalculator.
+ com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Term 3 Holidays
+DTSTART:20260926
+DTEND:20261012
+DTSTAMP:20261202T074933Z
+UID:school-2026-09-26-2026-10-12-term-3-holidays@api.workingdaycalculator.
+ com
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Summer Holidays (End of Year)
+DTSTART:20261219
+DTEND:20270101
+DTSTAMP:20261202T074933Z
+UID:school-2026-12-19-2027-01-01-summer-holidays-end-of-year@api.workingda
+ ycalculator.com
+END:VEVENT
+END:VCALENDAR

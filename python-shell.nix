@@ -8,6 +8,8 @@ pkgs.mkShell {
       pandas
       fontawesomefree
       icalendar
+      requests
+      python-dotenv
     ]))
   ];
 

@@ -17,7 +17,7 @@
     <div class="badge">
       <span class="dot"></span>
       <!-- #TODO Need to see how the public holidays  -->
-      <span><strong> TODAY'S HOTLINE</strong> <em></em> </span>
+      <span><strong> TODAY'S HOTLINE - {{ events }} </strong> <em></em> </span>
     </div>
     <div class="archive-controls">
       <button type="button" class="archive-btn" id="toggleZoomBtn">Magnify Text</button>
@@ -39,7 +39,13 @@
           <div class="masthead-en-title">OLD TIME NEWS</div>
           <div class="masthead-meta-line1">
 	  <!-- #TODO this is where the weather  --> 
-		  | This is for the weather | 
+	       📍 {{ weather.city }} |
+    🌎 {{ weather.country }} |
+    🌡️ Temperature {{ weather.temperature }}°C |
+    🤗 Feels Like {{ weather.feels_like }}°C |
+    💧 Humidity {{ weather.humidity }}% |
+    💨 Wind {{ weather.wind_speed }} m/s |
+    ☁️ {{ weather.description }} 
           <span class="phone"></span>
           </div>
           <div class="masthead-meta-line2">
@@ -72,7 +78,7 @@
         </article>
 
         <article class="lead-story-box">
-          <div class="lead-headline-col">
+          <div class="secondary-headline-col">
             <i class="fa-regular fa-share-from-square"></i> 
             <h2> <i class="fa-solid fa-newspaper"></i> </h2>
           </div>

@@ -65,6 +65,3 @@ Get a glimpse of OldTimeNews in action:
 
 -----
 
-## 📜 Changelog
-
-For a detailed history of updates, bug fixes, and new features, please refer to the [Changelog](https://github.com/BruceYoung19/OldTimeNews/blob/main/CHANGELOG.md).
