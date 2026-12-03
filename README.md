@@ -58,9 +58,8 @@ The application should then be accessible in your web browser, typically at `htt
 Get a glimpse of OldTimeNews in action:
 
 <div>
-  <img src="screenshots/Homepage.png" width="300" />
-  <img src="screenshots/SearchBeta.png" width="300" />
-  <img src="screenshots/Searchedresults.png" width="300" />
+  <img src="screenshots/Alpha1.png" width="300" />
+
 </div>
 
 -----
